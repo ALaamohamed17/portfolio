@@ -93,7 +93,7 @@ header .contact a:hover{
 }
 .landing .headshot img {
   width: 350px;
-  border-radius: 50%;
+  border-radius: 20px;
 }
 /* end landing */
 /* start skill section */
